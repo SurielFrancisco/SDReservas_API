@@ -132,6 +132,7 @@ Ejemplo de `VALIDATION_ERROR`:
 
 - Los identificadores son UUID.
 - Las fechas y horas de las respuestas vienen en UTC (ISO 8601). Las que se envían (`fecha`, `hora`) se interpretan en la **zona horaria del restaurante**.
+- Toda respuesta con una reserva incluye `restaurante: { id, nombre, zonaHoraria }`, para mostrar `inicio` en la hora local del restaurante y no en la del dispositivo.
 - Las rutas con `:id` o `:tableId` reciben un UUID. Si no lo es, responden `422`.
 
 ---

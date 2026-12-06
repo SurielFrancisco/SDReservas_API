@@ -22,7 +22,7 @@ const TOLERANCIA_MS = 15 * 60_000;
 const uuid = z.uuid();
 
 const incluir = {
-  restaurante: { select: { id: true, nombre: true } },
+  restaurante: { select: { id: true, nombre: true, zonaHoraria: true } },
   mesas: {
     include: {
       mesa: { select: { etiqueta: true, capacidad: true, estado: true, area: { select: { nombre: true } } } },

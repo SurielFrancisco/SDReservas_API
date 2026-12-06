@@ -32,7 +32,7 @@ const presencialSchema = z
   });
 
 const incluir = {
-  restaurante: { select: { id: true, nombre: true } },
+  restaurante: { select: { id: true, nombre: true, zonaHoraria: true } },
   cliente: { select: { id: true, nombre: true, email: true } },
   mesas: {
     include: {
